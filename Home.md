@@ -18,7 +18,7 @@ Pour ne pas trop charger le fichier de config principal, je vous conseille de cr
 [Créez un template](https://github.com/batgithub/Kirby-form-snippets/wiki/Template---with-config-file) `template/form.php` qui affichera tous les formulaires.
 
 ### Controller
-Créez un fichier `controller/form.php` qui s'occupera de récupérer les chanmps du formulaire, contrôler les données et envoyer l'email.
+[Créez un fichier](https://github.com/batgithub/Kirby-form-snippets/wiki/Controller) `controller/form.php` qui s'occupera de récupérer les chanmps du formulaire, contrôler les données et envoyer l'email.
 
 ### Blueprint
-Créez un fichier 'blueprints/pages/form.yml` qui permettra de paramétrer les formulaires (email receveur, selection du bon template de conf).
+[Créez un fichier](https://github.com/batgithub/Kirby-form-snippets/wiki/Blueprint) 'blueprints/pages/form.yml` qui permettra de paramétrer les formulaires (email receveur, selection du bon template de conf).
