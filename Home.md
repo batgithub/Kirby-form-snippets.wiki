@@ -1,9 +1,13 @@
 ## Présentation générale
 Ce plugin kirby permet de créer des formulaires plus facilement.
+Il permet de :
+- créer un formulaire à partir d'un tableau 
+- Récupérer les éléments (règle de validation, liste des inputs) grâce à une [classe](https://github.com/batgithub/Kirby-form-snippets/blob/new-inputs/classes/form.php)
+- envoyer un email retournant la totalité des informations entrées dans le formulaire.
 
-- Création d'un formulaire à partir d'un tableau
-- [Classe](https://github.com/batgithub/Kirby-form-snippets/blob/new-inputs/classes/form.php) permettant de récupérer les éléments (règle de validation, liste des inputs)
-- Un template d'email retournant la totalité des informations entrées dans le formulaire
+Pour la suite :
+L'étape suivante serait de créer un block formlulaire permettant à l'utilisateur de pouvoir éditer le formulaire directement depuis l'administration. Je souhaite créer un google form like avec Kirby.
+
 
 ## Comment utiliser
 
