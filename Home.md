@@ -26,3 +26,7 @@ Pour ne pas trop charger le fichier de config principal, je vous conseille de cr
 
 ### Blueprint
 [Créez un blueprint](https://github.com/batgithub/Kirby-form-snippets/wiki/Blueprint) 'blueprints/pages/form.yml` qui permettra de paramétrer les formulaires (email receveur, selection du bon template de conf).
+
+### Email template 
+Un template est déjà présent, il retourne l'ensemble des informations.
+Sinon vous pouvez[créez un nouveau template](https://github.com/batgithub/Kirby-form-snippets/wiki/Email-template).
