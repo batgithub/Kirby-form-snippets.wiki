@@ -1,4 +1,16 @@
-```php
+## Sélection du fichier de conf 
+```yml
+formCategory:
+  label: Template de formulaire
+  type: select
+  disabled: true
+  options: 
+    formCandidature : candidature
+    formContact : contact
+```
+
+## Exemple
+```yml
 title: Formulaire
 icon: ❓
 num: zero
