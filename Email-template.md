@@ -1,5 +1,7 @@
 Pour afficher la liste des valeurs associée avec les labels.
 
+Des cas particuliers sont créés pour afficher les réponses aux choix multiples. Et sur les cases à cocher, la valeur étant au format slug, nous transformons la valeur pour retrouver les espaces.
+
 ```php
   <?php foreach($datas as $field => $data): ?>
      <?= $data['label'] ?>
