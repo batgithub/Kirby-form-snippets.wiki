@@ -154,7 +154,7 @@
 | id | ✅   |     | lettre, chiffre, séparation par '-' ou '_'. Ne doit pas contenir d'espace, ni accents, ni caractères spéciaux
 | legend | ✅   |    | affiché pour décrire la suite de case
 | name | ✅ | | identifiant auquel seront reliée les cases
-| options | ✅ | | tableau des cases. `label`,`value`et `checked` 
+| options | ✅ | | tableau des cases. `label` et `checked` 
 
 
 
@@ -172,11 +172,10 @@
     'options'     => [
         [  
             'label'       => 'Oui je suis humain',
-            'value'       => 'oui'
+            'checked'     => true
         ],
         [  
-            'label'       => 'non je suis un robot',
-            'value'       => 'non'
+            'label'       => 'non je suis un robot'
         ]
     ]
 ]) ?>
@@ -190,12 +189,10 @@
         'id'       => 'equipe-experience',
         'options'     => [
             [  
-                'label'       => 'oui',
-                'value'       => 'oui'
+                'label'       => 'oui'
             ],
             [  
-                'label'       => 'non',
-                'value'       => 'non'
+                'label'       => 'non'
             ]
         ]
     ],
@@ -207,7 +204,7 @@
 | id | ✅   |     | lettre, chiffre, séparation par '-' ou '_'. Ne doit pas contenir d'espace, ni accents, ni caractères spéciaux
 | legend | ✅   |    | affiché pour décrire la suite de case
 | name | ✅ | | identifiant auquel seront reliée les cases
-| options | ✅ | | tableau des cases. `label`,`value`et `checked` seulement sur une seule option 
+| options | ✅ | | tableau des cases. `label`, `checked` seulement sur une seule option 
 
 
 # Section title
