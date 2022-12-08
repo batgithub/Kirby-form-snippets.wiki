@@ -210,6 +210,53 @@
 | options | ✅ | |  Options dont vous pouvez définir : `label`,`value`et `checked`. Si la `value` n'est pas renseignée elle sera générée à partir du label
 
 
+
+
+# Select
+## Code snippet
+
+**template**
+```php
+  <?php snippet('form-select', [
+    'label'       => 'Quel est l\'objet de votre message ?',
+    'id'       => 'objet',
+    'required'    => false,
+    'options'     => [
+        [  
+            'label'       => 'Général',
+        ],
+        [  
+            'label'       => 'Communication',
+        ]
+    ]
+]) ?>
+```
+**config**
+```php
+ "sujet"=>
+    [
+        "input"=>"select",
+        'label'       => "Quel est l\'objet de votre message ?",
+        'id'       => 'sujet',
+        'options'     => [
+          [  
+            'label'       => 'Général',
+          ],
+          [  
+            'label'       => 'Communication',
+          ]
+        ]
+    ],
+```
+
+## Options disponibles
+| Name | obligatoire | default | description 
+| --- | --- | --- | ---
+| id | ✅   |     | lettre, chiffre, séparation par '-' ou '_'. Ne doit pas contenir d'espace, ni accents, ni caractères spéciaux
+| label | ✅   |    | label du champ
+| options | ✅ | |  Options dont vous pouvez définir : `label`,`value`et `selected`. Si la `value` n'est pas renseignée, elle sera générée à partir du label
+
+
 # Section title
 Permets de partitionner un formulaire en section
 
