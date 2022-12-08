@@ -108,7 +108,7 @@
 | id | ✅   |     | lettre, chiffre, séparation par '-' ou '_'. Ne doit pas contenir d'espace, ni accents, ni caractères spéciaux
 | name | ✅   |    | utilisé pour lier le label et la case
 | label | ✅ | Texte affiché, on peut y mettre du HTML 
-| value |  | `label` | valeur envoyée.
+| value |  | `label` | valeur envoyée. Si elle n'est pas renseigné elle sera générée à partir du label.
 | checked |  |  | `'checked' => true` pour cocher la case par défaut
 
 
@@ -154,7 +154,7 @@
 | id | ✅   |     | lettre, chiffre, séparation par '-' ou '_'. Ne doit pas contenir d'espace, ni accents, ni caractères spéciaux
 | legend | ✅   |    | affiché pour décrire la suite de case
 | name | ✅ | | identifiant auquel seront reliée les cases
-| options | ✅ | | tableau des cases. `label`,`value`et `checked` 
+| options | ✅ | | Options dont vous pouvez définir : `label`,`value`et `checked`. Si la `value` n'est pas renseignée elle sera générée à partir du label
 
 
 
@@ -207,7 +207,7 @@
 | id | ✅   |     | lettre, chiffre, séparation par '-' ou '_'. Ne doit pas contenir d'espace, ni accents, ni caractères spéciaux
 | legend | ✅   |    | affiché pour décrire la suite de case
 | name | ✅ | | identifiant auquel seront reliée les cases
-| options | ✅ | | tableau des cases. `label`,`value`et `checked` seulement sur une seule option 
+| options | ✅ | |  Options dont vous pouvez définir : `label`,`value`et `checked`. Si la `value` n'est pas renseignée elle sera générée à partir du label
 
 
 # Section title
