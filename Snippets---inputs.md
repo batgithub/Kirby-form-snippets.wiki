@@ -254,6 +254,7 @@
 | --- | --- | --- | ---
 | id | ✅   |     | lettre, chiffre, séparation par '-' ou '_'. Ne doit pas contenir d'espace, ni accents, ni caractères spéciaux
 | label | ✅   |    | label du champ
+| multiselect |   |  false  | pour activer la selection multiple
 | options | ✅ | |  Options dont vous pouvez définir : `label`,`value`et `selected`. Si la `value` n'est pas renseignée, elle sera générée à partir du label
 
 
